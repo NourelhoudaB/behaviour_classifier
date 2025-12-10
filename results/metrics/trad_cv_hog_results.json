@@ -1,0 +1,21 @@
+{
+    "accuracy": 0.8336842105263158,
+    "feature_type": "hog",
+    "model_type": "LinearSVM + PCA",
+    "precision_violence": 0.8440180586907449,
+    "recall_violence": 0.8515144613983148,
+    "f1_violence": 0.8477496882439632,
+    "precision_nonviolence": 0.8211248285322359,
+    "recall_nonviolence": 0.8124321389793703,
+    "f1_nonviolence": 0.8167553554373038,
+    "confusion_matrix": [
+        [
+            2993,
+            691
+        ],
+        [
+            652,
+            3739
+        ]
+    ]
+}

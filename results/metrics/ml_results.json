@@ -1,0 +1,56 @@
+{
+    "RandomForest": {
+        "accuracy": 0.9187616099071207,
+        "precision_violence": 0.8810446847582126,
+        "recall_violence": 0.9833750854019585,
+        "f1_violence": 0.9294016358157555,
+        "confusion_matrix": [
+            [
+                3101,
+                583
+            ],
+            [
+                73,
+                4318
+            ]
+        ],
+        "used_pca": true,
+        "n_components": 100
+    },
+    "XGBoost": {
+        "accuracy": 0.9389473684210526,
+        "precision_violence": 0.9266637478108581,
+        "recall_violence": 0.9640173081302664,
+        "f1_violence": 0.9449715370018975,
+        "confusion_matrix": [
+            [
+                3349,
+                335
+            ],
+            [
+                158,
+                4233
+            ]
+        ],
+        "used_pca": true,
+        "n_components": 100
+    },
+    "LinearSVM": {
+        "accuracy": 0.7754798761609907,
+        "precision_violence": 0.796458141674333,
+        "recall_violence": 0.7886586199043498,
+        "f1_violence": 0.7925391921272457,
+        "confusion_matrix": [
+            [
+                2799,
+                885
+            ],
+            [
+                928,
+                3463
+            ]
+        ],
+        "used_pca": true,
+        "n_components": 100
+    }
+}
