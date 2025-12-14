@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data
+data/
+datasets/
+*.csv
+*.xlsx
+
+# Models
+models/
+*.pkl
+*.h5
+*.pt
+
+# Notebooks output
+.ipynb_checkpoints/
